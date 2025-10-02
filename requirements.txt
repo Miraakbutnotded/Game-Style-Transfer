@@ -1,0 +1,29 @@
+# Game Style Transfer Requirements
+
+# Deep Learning Framework
+torch>=2.0.0
+torchvision>=0.15.0
+
+# Image Processing
+Pillow>=9.0.0
+opencv-python>=4.7.0
+
+# Data Science & Visualization
+numpy>=1.21.0
+matplotlib>=3.5.0
+tqdm>=4.64.0
+
+# Jupyter Notebook
+jupyter>=1.0.0
+ipykernel>=6.0.0
+
+# Web Application
+streamlit>=1.28.0
+
+# Optional: GPU acceleration (install separately)
+# For CUDA support, install PyTorch with CUDA from pytorch.org
+
+# Development tools (optional)
+# black>=22.0.0
+# flake8>=4.0.0
+# pytest>=7.0.0
